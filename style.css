@@ -1,0 +1,148 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+.logo{
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+    background-color: #F7E733;
+    font-size: 2.4rem;
+    display: flex;
+    justify-content: center;
+}
+
+a{
+    text-decoration: none;
+    font-size: 1.2rem;
+    color: rgb(255, 255, 255);
+    padding: 2px;
+}
+
+a:hover{
+    border: 4px solid transparent;
+    transition: 1s;
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #1B998B;
+    height: 30px;
+}
+
+#hello{
+    height: 5px;
+    font-size: 1.5rem;
+}
+
+
+#name{
+    font-size: 2.5rem;
+    color: rgb(46, 31, 31);
+}
+
+.info{
+    font-size: 25px;
+}
+
+#contHead{
+    background-color: #1B998B;
+    display: flex;
+    justify-content: center;
+    font-size: 19px;
+}
+
+#projHead{
+    background-color: #1B998B;
+    display: flex;
+    justify-content: center;
+    font-size: 2.4rem;
+}
+
+#abtHead{
+    background-color: #1B998B;
+    display: flex;
+    justify-content: center;
+    font-size: 2.4rem;
+}
+
+span{
+    background: linear-gradient(270deg, #df8908 10%, #ff1d15 100%);
+}
+
+.footer{
+    padding: 20px;
+    background-color: #111;
+    color: white;
+    text-align: center;
+    margin-top: 40px;
+}
+
+.footer a{
+    color: #00bcd4;
+    text-decoration: none;
+}
+
+.footer a:hover{
+    text-decoration: underline;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.footer {
+    margin-top: auto;
+}
+
+.home-img img{
+    position: relative;
+    width: 22vw;
+    border-radius: 50%;
+    box-shadow: 0 0 25px solid #b7474b;
+    cursor: pointer;
+    transition: 0.2s linear;
+}
+
+body{
+    background-color: black;
+    color: white;
+    background-image: url(https://i.pinimg.com/1200x/c2/16/d8/c216d84821d1cecd17b7401710cdcdf9.jpg);
+}
+
+.home {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    padding: 50px;
+    
+}
+
+.intro {
+    max-width: 600px;
+}
+
+
+.project-body {
+    display: flex;         
+    align-items: center;   
+    justify-content: center;
+    gap: 40px;             
+    padding: 40px;
+}
+
+.project-text {
+    max-width: 600px;      
+    line-height: 1.6;      
+}
+
+#prj-img {
+    width: 30vw;           
+    flex-shrink: 0;        
+    border-radius: 50%;
+}
